@@ -1,0 +1,949 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelics and Conciousness Research",
+        "Institution": "Johns Hopkins School of Medicine",
+        "About": "The Center for Psychedelic and Consciousness Research at Johns Hopkins works to advance the scientific understanding of psychedelics and their potential for treating mental health disorders, enhancing well-being, and expanding our understanding of consciousness.",
+        "Address": "5510 Nathan Shock Dr, Baltimore, MD 21224"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.549292,
+          39.291339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Center for Psychedelic Research",
+        "Institution": "University of California San Diego",
+        "About": "The Center for Psychedelic Research (CPR) at UC San Diego fosters research to quantify the psychological, physiological and neural effects, medical value, and transformative properties of altered states of consciousness induced by psychedelics.",
+        "Address": "9500 Gilman Dr. La Jolla, CA 92093"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.236839,
+          32.860939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelic Research",
+        "Institution": "University of Colorado Denver",
+        "About": "We are a comprehensive, transdisciplinary center focused on researching the basic science, therapeutic effects and mechanisms, and social, economic, and public health implications of psychedelic drugs and providing training to prepare the next generation of researchers, clinicians, and community leaders in the responsible and evidence-based use of psychedelic therapies.  ",
+        "Address": "1201 Larimer St.\nDenver, CO 80204"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.002327,
+          39.746449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Charmaine & Gordon McGill Center for Psychedelic Research & Therapy",
+        "Institution": "The University of Texas at Austin, Dell Medical School",
+        "About": "The Charmaine and Gordon McGill Center for Psychedelic Research and Therapy at Dell Medical School at The University of Texas at Austin aims to advance the application of psychedelics for the treatment of mental health disorders through impactful clinical research.",
+        "Address": "1 University Station\nMail Stop A3000\nAustin, TX 78712"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.740176,
+          30.281979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelic Drug Research & Education",
+        "Institution": "The Ohio State University College of Social Work",
+        "About": "At the Center for Psychedelic Drug Research and Education, we are proud to be part of a movement which is not only redefining science but reimagining healing. Our mission - to cultivate a thriving and adaptive psychedelic ecosystem through innovative transdisciplinary research, comprehensive education, and dedicated service - guides us as we explore the frontiers of knowledge and service.",
+        "Address": "3650 Olentangy River Road, Suite 100\nColumbus, OH 43214"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.029116,
+          40.0345273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Parsons Research Center for Psychedelic Healing",
+        "Institution": "Icahn School of Medicine, at Mount Sinai",
+        "About": "The Parsons Research Center for Psychedelic Healing, based at Mount Sinai and the James J. Peters VA Medical Center, investigates the therapeutic potential of psychedelic compounds like MDMA and psilocybin for PTSD and trauma-related conditions. With PTSD affecting millions—especially veterans—there is an urgent need for more effective treatments. Our Center conducts clinical trials and research using neuroimaging and molecular biology, while also providing therapist training and leading public and scientific education efforts.",
+        "Address": "1425 Madison Ave., Box 1230, New York, NY 10029"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.943517,
+          40.791884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelic Therapies and Research",
+        "Institution": "California Institute of Integral Studies",
+        "About": "Driven by a passion to understand the human mind and supported by decades of rigorous inquiry into consciousness studies, CIIS created the Center for Psychedelic Therapies and Research (CPTR) in 2015. This included the first-ever university-affiliated psychedelic therapies and research certificate program, which continues to serve as the gold standard for post-graduate professional training in psychedelics. Psychedelic-assisted therapy is poised to revolutionize clinical mental health treatment, and we are leading the way.",
+        "Address": "1453 Mission St, San Francisco, CA 94103"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4164629,
+          37.7747168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelics and Spirituality",
+        "Institution": "Emory University",
+        "About": "After decades of stigmatization, psychedelic medicines have re-emerged onto the world stage as the most promising new mental health treatments in a half century. Highlighting the importance of spirituality for the therapeutic promise of these agents, studies consistently show that psychedelics enhance emotional wellbeing by inducing a range of experiences that provide people with an enhanced sense of meaning and purpose in their lives.",
+        "Address": "201 Dowman Drive, Atlanta, GA 30322"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3237147,
+          33.7969409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for the Science of Psychedelics",
+        "Institution": "Univeristy of California, Berkeley",
+        "About": "The UC Berkeley Center for the Science of Psychedelics (BCSP) is an academic center focused on advancing psychedelic research for the public good. The BCSP was founded in September 2020 by a multidisciplinary group of UC Berkeley faculty and is entirely funded through the generosity of donors. Housed within the Helen Wills Neuroscience Institute, the BCSP brings together faculty and researchers from across UC Berkeley. It serves as a leading, trusted source for scientific and interdisciplinary inquiry that informs knowledge and decision-making about psychedelics. BCSP also funds five fellowship programs that create opportunities for early-career researchers, journalists, documentary filmmakers, scholars, and creators.",
+        "Address": "119 California Hall, Berkeley, CA 94720-1500"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.281976,
+          37.881605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Centre for Psychedelic Research",
+        "Institution": "Imperial College London",
+        "About": "The Imperial Centre for Psychedelic Research has for the last two decades been spearheading psychedelic research in the United Kingdom - hereunder conducting landmark clinical trials that kick-started global efforts to develop psilocybin therapy into a licensed treatment for depression. ",
+        "Address": "South Kensington Campus, London SW7 2AZ, UK"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.179178,
+          51.499334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for the Neuroscience of Psychedelics",
+        "Institution": "Massachussettes General Hospital Department of Psychiatry",
+        "About": "The Center seeks to understand how psychedelics enhance the brain’s capacity for change, to optimize current treatments and create new treatments for mental illness, and to make the term “treatment resistant” obsolete.",
+        "Address": "55 Fruit Street, Boston, MA  02114"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.068753,
+          42.3628605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelic Medicine",
+        "Institution": "New York University Langone Health",
+        "About": "We have three transdisciplinary areas of focus: psychiatry, medicine, and preclinical research. Interactive platforms of research and education span the three core areas, providing the necessary infrastructure to generate knowledge, train scientists and clinicians, and ensure accurate dissemination of information surrounding the clinical use of psychedelics.",
+        "Address": "NYU Grossman School of Medicine, 550 First Avenue, New York, NY 10016"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.974583,
+          40.742309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Yale Program for Psychedelic Science",
+        "Institution": "Yale School of Medicine",
+        "About": "The Yale Program for Psychedelic Science supports a dynamic community of researchers investigating the effects of psychedelic agents on the mind and brain, their therapeutic potential, and their place in society. Our program spans several broad areas:\n\nNeuroscience – How do psychedelic drugs affect the brain, and what can they teach us about its normal organization and function?\nPsychology – How do psychedelic drugs affect the mind, and what can they tell us about its normal organization and function?\nTherapeutics – Can psychedelic drugs treat neurological and psychiatric disease? Who can they help? How should they be deployed? What are the risks?\nSociety – What is the place of psychedelic drugs in society?\nEducation – How can we best educate scientists, clinicians, and the general public about the complexities of psychedelic drug use? How can we train future leaders in this field?\n\nWe are committed to a transdisciplinary approach; we believe that by connecting scholars working across levels of analysis we can cultivate consilient understanding greater than the sum of its parts.",
+        "Address": "Department of Psychiatry\n300 George Street\nNew Haven, CT 06511"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.931014,
+          41.305293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Research Consortium",
+        "Institution": "University of Colorado Anschutz",
+        "About": "Colorado is leading the way in the advancement of psychedelics. We are one of only two states that has legalized the cultivation, possession, and sharing of mushrooms containing the psychedelic compound, psilocybin. We have also created a well-regulated system to provide safe access to psilocybin under the care of licensed facilitators and healing centers. Researchers at two of the campuses of the University of Colorado, our major public university system, are working to understand psychedelics and advance their safe use. We have come together to form the University of Colorado Psychedelic Research Consortium to share our expertise and work together to advance our mutual goals for the benefit of all Coloradans.",
+        "Address": "1890 N Revere Ct\nSuite 4003\nMail Stop F546\nAurora, CO 80045"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.842433,
+          39.674901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Portland Institute for Psychedelic Science",
+        "Institution": "The Portland Institute for Psychedelic Science",
+        "About": "The Portland Institute for Psychedelic Science (PIPS) is dedicated to advancing the field of psychedelic research and therapies. We seek to better understand and refine the therapeutic potential of psychedelics through rigorous scientific research, to offer transformative psychedelic-assisted therapies grounded in evidence-based practices, and to cultivate excellence among psychedelic-assisted therapy providers through our specialized training programs. Committed to healing and innovation, we strive to advance the standard for efficacy and integrity in psychedelic science and services across the region. ",
+        "Address": "3700 N Williams Ave\nPortland, Oregon 97227"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.6664073,
+          45.5496824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Multidisciplinary Association for Psychedelic Studies",
+        "Institution": "Multidisciplinary Association for Psychedelic Studies",
+        "About": "Since our founding in 1986, the Multidisciplinary Association for Psychedelic Studies (MAPS) has been the leading organization building the movement to foster evidence-based approaches to psychedelics and the people who use them. When used safely and responsibly, psychedelics have the potential to promote personal growth and well-being and treat various mental health conditions. Three pillars guide our efforts to bring access to psychedelic Healing For All who can benefit: advancing research, changing policies, and shaping culture. ",
+        "Address": "3141 Stevens Creek Blvd #40563, San Jose, CA 95117"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.951607,
+          37.3240775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Science Initiative",
+        "Institution": "University of Utah, Huntsman Mental Health Institute",
+        "About": "The mission of U-PSI is to study, develop, and implement psychedelic medicine interventions in a rigorous and evidence-based fashion to address the unmet needs of patients suffering with difficult to treat conditions and advance the development of this field. Our work has focused on integrating psychedelic interventions with mindfulness practice as well as exploring group-based interventions. ",
+        "Address": "501 Chipeta Way\nSalt Lake City, Utah 84108"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.8223133,
+          40.7586263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Naropa Center For Psychedelic Studies",
+        "Institution": "Naropa University",
+        "About": "After 50 Years of intellectual prohibition, a recent resurgence in science and research has demonstrated remarkably promising results for the use of psychedelic substances in the treatment of depression, end-of-life anxiety, addiction, and other mental health conditions. As a leader in the integration of contemplative training with counseling psychology, chaplaincy, eco-psychology and other therapeutic disciplines, Naropa University’s unique positioning has enabled a dedicated team to help expand the unprecedented healing potential within this emerging field. ",
+        "Address": "\n2130 Arapahoe Avenue\nBoulder, CO 80302"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.2668581,
+          40.0144035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Holistic Interdisciplinary Research in Psychedelics",
+        "Institution": "Washington University School of Medicine",
+        "About": "CHIRP brings scientists and clinicians from various disciplines throughout Washington University together to conduct clinical research using psychedelics as medical treatment. Through collaboration across disciplines, our research team investigates the how, why and for whom psychedelic treatments may be effective, and how those treatments may work in real-world settings.",
+        "Address": "Department of Psychiatry\nHealthy Mind Lab\n600. S. Taylor Avenue, Suite 121\nSt. Louis, MO 63110"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.259722,
+          38.634909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Michigan Psychedelic Center",
+        "Institution": "Univeristy of Michigan Medical School",
+        "About": "The Michigan Psychedelic Center (M-PsyC) launched at the University of Michigan in 2022 with a mission to advance multidisciplinary education, research, therapy, and community engagement related to psychedelics.",
+        "Address": "1301 Catherine Street\nAnn Arbor, MI 48109-5048"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.7321918,
+          42.2840312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Kadima Neuropsychiatry Institute",
+        "Institution": "Kadima Neuropsychiatry Institute",
+        "About": "Kadima Neuropsychiatry is at the forefront of advancing mental health care through clinical research. We conduct FDA regulated trials exploring next generation treatments for mood disorders such as depression, anxiety, and PTSD. Our current and upcoming studies explore a wide range of investigational treatments, including psychedelics (such as psilocybin, psilocin, LSD, DMT, and 5-MeO-DMT), novel forms of ketamine, breakthrough medications with new mechanisms of action, advanced medical devices and virtual reality therapies.",
+        "Address": "3252 Holiday Ct Ste 112, La Jolla, CA 92037"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.233029,
+          32.870377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Science Institute",
+        "Institution": "Psychedelic Science Institute",
+        "About": "At Psychedelic Science Institute (PSI), we’re reimagining mental health care: combining decades of clinical experience, evidence-based psychedelic therapy, and a commitment to inclusion. Our team brings together leaders in neuroscience, psychiatry, and psychotherapy, building on the legacies of the TRIP Center and California Center for Psychedelic Therapy.",
+        "Address": "1301 20th Street, Suite 540\nSanta Monica, CA 90404"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.480984,
+          34.0299737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Transdisciplinary Center for Research in Psychoactive Substances",
+        "Institution": "University of Wisconsin - Madison",
+        "About": "The mission of the UW–Madison Transdisciplinary Center for Research in Psychoactive Substances is to support research and educational activities regarding psychedelic drugs and related compounds. The Center supports the UW–Madison campus and the Wisconsin community with research infrastructure, such as drug dosing rooms, treatment facilitator training, and education. Although some work focuses on drugs with a clear psychedelic effect, related substances may have clinical effects on mood or behavior without the psychedelic experience, thus the use of the term “psychoactive.”",
+        "Address": "TCRPS\nRennebohm Hall\n777 Highland Ave.\nMadison, WI 53705"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.428889,
+          43.076619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Psychedelic Science Initiative at Roswell Park",
+        "Institution": "Roswell Park Comprehensive Cancer Center ",
+        "About": "The Psychedelic Science Initiative (PSI) at Roswell Park launched in 2024 with the goal of understanding how psychedelics, such as psilocybin, may help alleviate physical, psychological, and spiritual symptoms that contribute to suffering in those with cancer.",
+        "Address": "Roswell Park Comprehensive Cancer Center\nElm and Carlton Streets\nBuffalo, NY 14263"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.853961,
+          42.898392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Research Center",
+        "Institution": "National Institute of Mental Health",
+        "About": "The center is primarily devoted to research into the neurobiology of the effect and therapeutic use of psychedelics and other psychoactive substances. The research activities bring together the preclinical and clinical team in one unit with the aim of covering the issue of psychedelics from the molecular level, analytical methods, experiments with tissue cultures, behavioral experiments on animals, neuroimaging approaches to classic clinical evaluations with a clear therapeutic focus. In preclinical experiments, great emphasis is placed on the translational validity of the data.",
+        "Address": "Topolová 748\n250 67 Klecany\nCzech Republic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.419471,
+          50.1788667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Center of Excellence in Psilocybin Research and Treatment",
+        "Institution": "The Institute for Advanced Diagnostics and Therapeutics",
+        "About": "With the Center of Excellence, Sheppard Pratt solidifies our place as a leader in the clinical understanding and development of psychedelic treatment protocols for psychiatrically ill populations. Our goal is to look not merely at clinical outcomes, but at why these transformational changes are occurring. Our efforts are two-fold: to provide novel therapeutic avenues for patients with few other options and to understand the specific causes of their outcomes. ",
+        "Address": "6501 N. Charles Street Baltimore MD 21204"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6257633,
+          39.3686393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Clinical Psychedelic Lab",
+        "Institution": "Monash Univeristy",
+        "About": "Australia's first psychedelic laboratory is pioneering a rigorous program of research and training in psychedelic therapies. Led by Dr Paul Liknaitzky, the lab is focused on investigating novel applications for psychedelic therapies, translating evidence into best clinical practice, exploring and mitigating under-examined risks, delivering next-generation therapist training, and improving access and affordability.",
+        "Address": "Wellington Road\nClayton\nVictoria 3800\nAustralia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.1334717,
+          -37.9152861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Cohen Psychedelic Research & Health Initiative",
+        "Institution": "Steven & Alexandra Cohen Foundation",
+        "About": "Millions of Americans suffer from depression, anxiety, addiction, post-traumatic stress disorder (PTSD), Alzheimer’s, and other mental health conditions.  Unfortunately, too often the current treatment approaches have limited effectiveness resulting in lifetimes of unbearable symptoms, lowered quality of life, and high rates of mortality. However, psychedelic compounds present a new opportunity for addressing these treatment-resistant conditions.  Based on early studies, psilocybin, the active ingredient of “magic mushrooms”, has positive and long-lasting effects on some of the most debilitating and chronic medical conditions, including addiction, anxiety, and major depression. Similarly, in a study of MDMA-assisted psychotherapy, approximately two-thirds of patients with treatment-resistant PTSD no longer met the diagnostic criteria for PTSD at the one-year follow-up. Research on these psychedelic compounds has been postponed for decades while millions of Americans have profoundly suffered. It’s time to unlock the potential of psychedelic medicine and improve the lives of patients and their families. Currently, the Foundation is one of the largest private funders of psychedelic research in the country as we push to fund ground-breaking projects and bring hope to patients with these devastating conditions.",
+        "Address": "46 Cummings Point Rd\nStamford, CT 06902-7912\nUnited States"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5538015,
+          41.0283868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Research & Therapy Development",
+        "Institution": "University of Zurich",
+        "About": "Our research group is dedicated to advancing the understanding of psychedelic medicines and their therapeutic potential in mental health. By investigating their transdiagnostic mechanisms of action, we aim to uncover how psychedelics enhance neurobehavioral plasticity, facilitate therapeutic experiences, and support psychotherapeutic processes. We integrate neuroscience, clinical research, and psychotherapy development to study compounds such as ayahuasca-analogue DMT formulations, 5-MeO-DMT, psilocybin, and ketamine. Our mission is to bridge early-phase clinical research and drug development with psychotherapy innovation, translating basic science into safe, effective, and scalable interventions that redefine psychedelic treatment paradigms in mental health care.\n",
+        "Address": "Department of Psychiatry, Psychotherapy and Psychosomatics\nPsychedelic Research & Therapy Development\nUniversity of Zurich\nLenggstrasse 31\nCH-8032 Zurich\nSwitzerland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5644,
+          47.3667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Center for Psychedelics Research and Treatment",
+        "Institution": "Feinstein Institutes for Medical Research",
+        "About": "Led by Dr. John Kane and Dr. Nehal Vadhan, the Center for Psychedelics Research and Treatment (CPRT) in the Institute of Behavioral Science at the Feinstein Institutes for Medical Research focuses on studying psychedelic drugs as treatment for patients with psychiatric disorders",
+        "Address": "2000 Marcus Avenue\nNew Hyde Park, NY 11042"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.6990013,
+          40.759315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Association of Canada",
+        "Institution": "Psychedelic Association of Canada",
+        "About": "In a little more than two years, the PAC successfully worked with Health Canada and representatives of all political parties to support access to psilocybin at end of life and to achieve Special Access Program status. Its 14,000+ name petition in support of plant and fungi medicine was read aloud in parliament. The PAC’s founders and board members comprise the leader's elders and pioneers in Canada’s psychedelic space. Its members are the leading psychedelic community in Canada, with close to 1,000 members from coast to coast.",
+        "Address": "228-2 Bluewater Road Bedford, NS B4B 1G8 Canada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.708897,
+          44.725628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Harvard Study of Psychedelics in Society and Culture",
+        "Institution": "Harvard Univeristy",
+        "About": "The Study of Psychedelics in Society and Culture will approach the field from a range of humanistic and social scientific viewpoints including law, policy, ethics, religion and spirituality, the nature of consciousness, and art and literature.",
+        "Address": "Massachusetts Hall, Cambridge, MA 02138"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1182875,
+          42.3744495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Medicinal Psychedelics Research Network",
+        "Institution": "University of Melbourne",
+        "About": "The MPRN aims to facilitate engagement between Australian and international colleagues to consider research, policy and regulatory questions, as well as potential new opportunities for patient treatment.",
+        "Address": "Parkville VIC 3010, Australia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9515533,
+          -37.7871148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychae Institute",
+        "Institution": "University of Melbourne",
+        "About": "Psychae Institute is a new non-profit research centre dedicated to developing novel psychedelic therapies as registered medical treatments for mental disorders and other diseases, and as support for psychological wellbeing. We are achieving this using world-class biopharmaceutical research and development approaches within our global partner network.",
+        "Address": "University of Melbourne, 207 Bouverie St, Carlton, VIC 3053, Australia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9619479,
+          -37.8013789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic Research in Science and Medicine (PRISM)",
+        "Institution": "Psychedelic Research in Science & Medicine ",
+        "About": "Psychedelic Research in Science & Medicine (PRISM) is a DGR-1 charity, established in 2011 to initiate, coordinate, and support formal research into the applications of medicinal psychedelics and related technologies. PRISM provides scientific expertise for clinical trial and technology development for medicinal psychedelics and consciousness research. PRISM supports clinical research for the treatment and prevention of conditions for which current therapies provide limited relief.",
+        "Address": "PO Box 72, Balwyn North, VIC 3104, Australia "
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.082077,
+          -37.7934498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "MIND Foundation",
+        "Institution": "Mind Foundation",
+        "About": "The MIND Foundation is a European non-profit science and education organization that promotes psychedelic research and therapy. Our work builds on the neurobiological and psychological potential of psychedelics to improve mental health and well-being in a clinical setting; for which the scientific base is firmly growing.",
+        "Address": "Boxhagener Str. 78\nIn den Schreibfederhöfen, Eingang 3 (Hinterhof)\n10245 Berlin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.4,
+          52.5167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Synthesis Institute",
+        "Institution": "The Resurgence Training Institute Inc.",
+        "About": "Since its inception in 2018, The Synthesis Institute has been at the forefront of the modern psychedelic resurgence, becoming one of the first legal psychedelic retreats to systematically collect participant data in collaboration with renowned research institutions.",
+        "Address": "Korte Leidsedwarsstraat 12, 1017 RC Amsterdam, The Netherlands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.882089138,
+          52.36509323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychopharmacology In Maastricht",
+        "Institution": "Maastricht University",
+        "About": "The psychopharmacology department at Maastricht University focuses on the cognitive, behavioral, and biological effects of various substances, ranging from pharmaceutical to recreational drugs.",
+        "Address": "Universiteitssingel 40\nMaastricht\n6229 ER\nThe Netherlands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.7164417,
+          50.836635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Advanced Education in Psychedelic Therapy",
+        "Institution": "OPEN Foundation",
+        "About": "Founded in 2007, the OPEN Foundation is the leading nonprofit organisation in the Netherlands and Europe dedicated to advancing the knowledge and understanding of psychedelics through research. We aim to optimise the potential of psychedelics in a therapeutic context and to help integrate psychedelics into society in a way that’s both sustainable and responsible. We fulfil our mission by bringing together and educating professionals, policymakers, and the public through conferences, trainings, membership programmes, and by facilitating and promoting rigorous, interdisciplinary research.",
+        "Address": "OPEN Foundation, Sinderenstraat 6, 1107 TN, Amsterdam, Netherlands."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.88969,
+          52.37403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Liecht Lab",
+        "Institution": "University of Basel",
+        "About": "Our research is focused on the pharmacology of psychoactive substances. This may include the designing and synthesis of novel compounds in collaboration with medicinal chemists. Many compounds studied in our laboratory are also misused recreationally as classic or novel psychoactive substances. We then study the mechanism of action of these substances in comparison with classic drugs of abuse or well-known psychoactive substances using in vitro pharmacological approaches. This includes the study of the receptor and transporter interaction profiles using receptor binding assays and tests of function such as transporter inhibition in vitro in human cells expressing different human target as well as receptor activation assays. Toxicology studies may also be performed mainly in collaboration with other groups. We perform studies of the metabolism in vitro. Then many substances are further investigated in vivo in humans. For example, we have extensively investigated the clinical pharmacology of MDMA including many phase 1 studies in healthy subjects to examine the pharmacokinetics, tolerability, acute effects, pharmacogenetics, metabolism, and safety pharmacology. The group has also conducted a series of clinical studies on the acute effects of the classic psychedelic substance LSD in humans. This includes studies of the acute subjective, emotional, autonomic, and endocrine effects of LSD, safety studies, pharmacokinetics, and pharmacokinetic- pharmacodynamic modeling. Then, different psy-choactive substances are compared with each other. This includes comparative studies of MDMA, LSD, d-amphetamine or of LSD and psilocybin. Furthermore, LSD is currently being investigated as a medication in patients with anxiety disorder, major depression, and cluster headache in collaboration with the respective clinical experts.",
+        "Address": "Department of Biomedicine\nHebelstrasse 20\n4031 Basel\nSwitzerland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.57327,
+          47.55839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Heffter Research Institute",
+        "Institution": "Univerity of Zurich",
+        "About": "The Heffter Research Institute promotes research of the highest scientific quality with the classic hallucinogens and related compounds (sometimes called psychedelics) in order to contribute to a greater understanding of the mind leading to the improvement of the human condition, and to alleviate suffering.",
+        "Address": "Rämistrasse 71, 8006 Zürich, Switzerland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5490938,
+          47.3746371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Stanford Psychedelic Science Group",
+        "Institution": "Stanford University",
+        "About": "We are an interdisciplinary community of mental health professionals, trainees, students, and researchers dedicated to elevating the discussion about psychedelic science and medicine. Our mission is to offer free, high quality education, facilitate collaboration and mentorship, and promote the advancement of research into psychedelic substances and their effects in the domains of mental health, neuroscience, consciousness, and culture.",
+        "Address": "300 Pasteur Drive\nStanford, CA 94305"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.17649,
+          37.433659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Usona Institute",
+        "Institution": "Usona Institute",
+        "About": "Usona Institute is a 501(c)(3) non-profit medical research organization dedicated to supporting and conducting pre-clinical and clinical research to further the understanding of the therapeutic effects of psilocybin and other consciousness-expanding medicines. Our focus is on alleviating depression in people for whom current medical treatments fall short in offering relief and a better quality of life.",
+        "Address": "2881 Woods Hollow Rd.\nMadison, WI 53711"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.32629395,
+          40.92319107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Beckley Foundation",
+        "Institution": "The Beckley Foundation",
+        "About": "The Beckley Foundation pioneers psychedelic research to drive evidence-based drug policy reform, founded and directed by Amanda Feilding as a UK-based think-tank and NGO.",
+        "Address": "The Beckley Foundation\nBeckley Park\nOxford, OX3 9SY\nUnited Kingdom"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.16338,
+          51.803122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Center for Psychedelic Policy",
+        "Institution": "The Center for Psychedelic Policy ",
+        "About": "The Center for Psychedelic Policy (CPP) is a think tank focused on solving the most urgent challenge in psychedelic therapy today: affordability. Without a clear strategy to make treatment accessible, state programs will remain out of reach for the vast majority—and vulnerable to rollback",
+        "Address": "Oregon, USA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.737257,
+          43.9792797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Psychedelic-Assisted Therapies Program",
+        "Institution": "Dana Farber Cancer Institute, Harvard Medical School Teaching Hospital",
+        "About": "Our mission is to develop and assess psychedelic-assisted therapies in the context of cancer care through research, education and clinical implementation.​ Our priorities are to develop safe, effective, and equitable models of psychedelic-assisted therapy that are rooted in humanity and authentic relationships, allowing the powerful potential of psychedelics to facilitate deepening healing through connection, meaning, and transcendence.",
+        "Address": "25 Shattuck Street\nBoston, MA 02115\n617-432-1000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1038922,
+          42.3369167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Translational Psychedelic Research Program",
+        "Institution": "University of California San Francisco",
+        "About": "The Translational Psychedelic Research (TrPR) Program brings together scientists and care providers across disciplines to investigate psychedelic drugs as potentially transformative treatments for the most serious unmet medical needs. We are dedicated to understanding how psychedelics work in order to best optimize and personalize these treatments to be maximally safe, effective, and accessible for patients.",
+        "Address": "505 Parnassus Ave. San Francisco, CA 94143"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4574027,
+          37.76307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Oregon Psychedelic Institute",
+        "Institution": "Oregon Psychedelic Institute",
+        "About": "OPI is dedicated to the advancement of psychedelic sciences via education, research, and service, based in Joseph, Oregon, where nature inspires our work.",
+        "Address": "PO Box 485 JOSEPH OR 97846"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.2269005,
+          45.3449938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Centre for Psychedelics Health & Research",
+        "Institution": "Providence Care Hospital",
+        "About": "We taking a comprehensive approach to exploring the potential of psychedelics to transform healthcare through clinical trials, biomarker innovation and education.",
+        "Address": "\n752 King St. West Kingston, ON K7L 4X3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5274078,
+          44.2171112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Cambridge Psychedelic Research Group",
+        "Institution": "University of Cambridge",
+        "About": "The Cambridge Psychedelic Research Group (CPRG), led by Dr Liliana Galindo, is at the forefront of a pioneering partnership among the University of Cambridge, the Cambridgeshire and Peterborough NHS Foundation Trust (CPFT), and the Cambridge University Hospitals NHS Foundation Trust (CUH). Together, these institutions are uniting their expertise to accelerate the development of innovative psychedelic therapies and redefine the future of mental healthcare.",
+        "Address": "The Old Schools, Trinity Ln, Cambridge CB2 1TN, United Kingdom"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.116208,
+          52.205118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "MINDS - Multidisciplinary Investigation into Novel Discoveries & Solutions",
+        "Institution": "MINDS",
+        "About": "The Center for MINDS is a nonprofit organization advancing research into tools and practices that catalyze breakthrough insights and innovation to help humanity solve its most pressing challenges. Based on historic and growing contemporary evidence, we believe that new novel states of consciousness, facilitated by practices such as breath work, meditation, and psychedelics, may help a new generation of ‘solutioneers’ catalyze transformative insights and innovations into realized products and services that can bridge our species and planet into a flourishing and brilliant future.",
+        "Address": "403 Academy Dr.\nAustin, TX 78704-1812"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7444054,
+          30.2515405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Spanish Society of Psychedelic Medicine",
+        "Institution": "Spanish Society of Psychedelic Medicine",
+        "About": "The Spanish Society of Psychedelic Medicine (SEMPsi) is a non-profit organization comprised of clinical professionals and researchers in the field of mental health. Its objective is to promote the therapeutic use of and research into psychedelic substances within an ethical, culturally respectful, and evidence-based framework.\nIt also carries out scientific outreach and training activities.\n",
+        "Address": "Carrer de Sepúlveda, 65, Oficina 2, 08015 Barcelona, Spain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.1586858,
+          41.3803466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Inawe Foundation",
+        "Institution": "Inawe Foundation",
+        "About": "A non-profit organization that promotes innovation in mental health by developing an ecosystem that facilitates the implementation of Psychedelic-Assisted Therapies (PACs).",
+        "Address": "Spain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.8379791,
+          39.3260685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Psychedelic Coalition for Health",
+        "Institution": "The Psychedelic Coalition for Health",
+        "About": "The Psychedelic Coalition for Health is a psychedelic medicine education, training and advocacy project by Nicholas Brüss and Lauren Taus. We offer training in psychedelic-assisted therapy and integration for licensed clinicians, and public education programs advocating for the psychedelic medicine health and happiness.",
+        "Address": "Los Angeles, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.242766,
+          34.0536909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Boston Psychedelic Research Group",
+        "Institution": "The Boston Psychedelic Research Group",
+        "About": "The Boston Psychedelic Research Group is a Massachusetts nonprofit corporation committed to the promotion, dissemination, and advancement of psychedelic research. We are a hub for education about the powerful benefits psychedelic-assisted therapy can have in the treatment of a wide variety of mental health issues. We do this primarily by holding bimonthly meetings where attendees can gather and converse, hear a prominent speaker share his or her work, and participate in a Q&A session.",
+        "Address": "Cambridge, Massachusetts"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1040018,
+          42.3656347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Chacruna Psychedelic Institute for Plant Medicine",
+        "Institution": "Chacruna Psychedelic Institute for Plant Medicine",
+        "About": "We promote reciprocity in the psychedelic community, and support the protection of sacred plants and cultural traditions. We advance psychedelic justice through curating critical conversations and uplifting the voices of women, queer people, Indigenous peoples, people of color, and the Global South in the field of psychedelic science.",
+        "Address": "1650 California St, Apt 10\nSan Francisco, CA 94109-4633"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4215957,
+          37.7907682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The Psychedelic Pharmacists Association",
+        "Institution": "The Psychedelic Pharmacists Association",
+        "About": "The Psychedelic Pharmacists Association (PPA) is a community of pharmacists and pharmacist-allies advocating for, educating on, and collaborating about the therapeutic use of psychedelic medicines and their place in the continuum of care. We are a global community and welcome members across the world.",
+        "Address": "Post Office #443, Yachats, Oregon, 97498, United States."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.1042666,
+          44.3105422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "The People of Color Psychedelic Collective",
+        "Institution": "The People of Color Psychedelic Collective",
+        "About": "The POCPC brings psychedelic education to people of color. Our organization creates spaces for people of color to learn about the harms of the war on drugs and the healing properties of psychedelics. We are committed to helping build a healing infrastructure that centers care, affordability, and accessibility for communities of color while reducing harm.  We provide outreach, events, and educational content created by and for people of color to further our collective knowledge.",
+        "Address": "PO BOX 286716\nNew York, NY 10128"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9511392,
+          40.7817387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Name": "Asian Americans for Psychedelic Advocay",
+        "Institution": "Asian Americans for Psychedelic Advocay",
+        "About": "We are dedicated to amplifying the voices of Asian Americans and Asians in the Psychedelic Renaissance. We advocate for education, access, equitable policy, culturally informed frameworks, and the empowerment of our communities within this transformative movement.",
+        "Address": "Bay Area, California"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.3558473,
+          37.7884969
+        ]
+      }
+    }
+  ]
+}
